@@ -1,0 +1,28 @@
+# Build artifacts
+/Debug/
+/Release/
+*.elf
+*.axf
+*.map
+*.bin
+*.hex
+*.log
+
+# IDE / OS files
+/.metadata/
+/*.launch
+/.settings/
+/.project
+.cproject
+.build/
+
+# STM32CubeMX
+*.ioc.user
+*.mxproject
+
+# Misc
+*.o
+*.d
+*.swp
+.vscode/
+.idea/
