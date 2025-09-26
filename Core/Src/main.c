@@ -188,6 +188,7 @@ void SystemClock_Config(void)
 }
 
 /* USER CODE BEGIN 4 */
+/* lab8 */
 /* USER CODE END 4 */
 
 /**
